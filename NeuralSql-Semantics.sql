@@ -1,5 +1,5 @@
 -- =============================================================
--- PROJECT: SemanticGraph-SQL (Symbolic AI Engine)
+-- PROJECT: SemanticGraph-SQL ( AI Engine)
 -- AUTHOR: [Giuseppe D'Ambrosio - Claudia Covucci]
 -- DESCRIPTION: A relational framework for semantic analysis, 
 --              KNN clustering, and vector distance in MySQL.
